@@ -1,0 +1,186 @@
+.login {
+    display: flex;
+    width: 500px;
+    height: 400px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.lgn {
+    width: 100%;
+    background: #d63384;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+h3 {
+    color: #ffffff;
+    margin-bottom: 30px;
+    text-align: center;
+
+}
+
+.lgn input {
+    margin-bottom: 20px;
+    padding: 10px 5px;
+    border: none;
+    border-bottom: 2px solid white; 
+    background: transparent;
+    outline: none;
+    color: white;
+}
+
+.lgn input::placeholder {
+    color:#ffffff;
+
+}
+
+.is {
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    background-color: #8e4bc9;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.cc {
+    margin-top: 10px;
+    font-size: 14px;
+    color: rgb(201, 137, 225);
+    text-align: center;
+}
+.v1 {
+    display: flex;
+    height: 100vh;
+}
+.v{
+    background: white;
+    color: #d63384;
+    padding: 10px;
+    border-radius: 20px 0 0 20px;
+    margin-right: -20px; 
+}
+.usuarios {
+     background: white;
+    color: #d63384;
+    padding: 10px;
+    border-radius: 20px 0 0 20px;
+    margin-right: -20px; 
+}
+
+.barra_lateral {
+    width: 200px;
+    background: #d63384;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.clientes {
+    flex: 1;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 20px 0 0 20px;
+    
+}
+
+.buscar {
+    width: 70%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background: #EF94C6;
+}
+
+.usuario {
+    float: right;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    color: #d63384;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ffffff;
+}
+.botones{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+.añadir {
+    background: white;
+    color: #d63384;
+    padding: 10px;
+    border-radius: 20px 0 0 20px;
+    margin-right: -20px;
+}
+
+.agregar {
+    flex: 1;
+    background: #ffffff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.titulo {
+    color: #d63384;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+.nombre {
+    width: 150%;
+    padding: 10px;
+    border-radius: 20px;
+    background: #EF94C6;
+    margin-bottom: 20px;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.apellido {
+    width: 150%;
+    padding: 10px;
+    border-radius: 20px;
+    background: #ef94c6;
+    margin-bottom: 20px; display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.cumpleaños {
+    width: 150%;
+    padding: 10px;
+    border-radius: 20px;
+    background: #eF94C6;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+button {
+    margin-top: 10px;
+    padding:10px 10px;
+    border: 2px solid #28AF84; 
+    background: transparent;   
+    color: #28af84;            
+    border-radius: 20px;      
+    cursor: pointer;
+}
